@@ -7,10 +7,10 @@ marks = np.array([
 ])
 
 #Display marks of Hari
-print(marks[1])
+print(marks[2])
 #display maths mark of hari 
 print(marks[1, 0])
-#display  malayalam marks of all students
+#display  malayalam arks of all students
 print(marks[:, 2])
 
 #display  malayalam marks  and cs of all students

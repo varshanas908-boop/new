@@ -29,8 +29,8 @@ arr=np.array(attendance)
 # studentwise present count
 # print(np.sum(arr,axis=1))
 
-# daywise
-# print(np.sum(arr,axis=0))
+#daywise
+print(np.sum(arr,axis=0))
 
 
 # display attensdance student3
@@ -42,13 +42,13 @@ arr=np.array(attendance)
 
 # display all students friday attendance
 
-# print(arr[:,-1])
+#print(arr[:,-1])
 
 # update student10 tuesday attendance as present
 
 # arr[9,1]=1
 
-# print(arr)
+#print(arr)
 
 
 student_wise_absent_count = np.count_nonzero(arr==0,axis=1)
